@@ -57,3 +57,5 @@ Then use these credentials to login as admin.
 
 
 ```
+admin@gmail.com
+123456
